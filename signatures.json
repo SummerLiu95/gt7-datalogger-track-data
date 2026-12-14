@@ -2,7 +2,7 @@
  "format": "gt7-datalogger-track-signatures",
  "version": 1,
  "counts": {
-  "configurations": 122,
+  "configurations": 132,
   "with_signature": 82,
   "from_survey": 64,
   "from_capture": 18,
@@ -11,7 +11,7 @@
   "path_step_m": 20,
   "ambiguous": 15,
   "flagged": 10,
-  "reverse_layouts": 36
+  "reverse_layouts": 41
  },
  "dropped_captures": [
   {
