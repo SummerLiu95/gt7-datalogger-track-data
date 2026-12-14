@@ -8846,10 +8846,10 @@
    "official_id": "8d429d",
    "official_name": "Eiger Nordwand",
    "length_m": 2359.0,
-   "min_x": -542.2,
+   "min_x": -542.5,
    "max_x": 104.4,
    "min_z": -415.6,
-   "max_z": 341.8,
+   "max_z": 342.3,
    "provenance": "survey",
    "path": [
     [70, -268],
