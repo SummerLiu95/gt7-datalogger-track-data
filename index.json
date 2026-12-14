@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 90,
-  "points": 507736,
+  "points": 509488,
   "corners_labelled": 898,
   "corrected": 9
  },
@@ -2567,17 +2567,17 @@
    "bundle": {
     "file": "tracks/sugo-international-racing-course.json",
     "track": "SUGO International Racing Course",
-    "points": 3946,
+    "points": 5698,
     "manual_points": 3742,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
-    "finish_crossings": 6,
+    "runs": 43,
+    "sources": 2,
+    "finish_crossings": 18,
     "corners": 14,
     "sections": 1,
     "sectors": 0,
-    "updated_at": "2026-11-05T11:14:50.692418+00:00",
-    "bytes": 605465
+    "updated_at": "2026-11-27T01:37:40.585239+00:00",
+    "bytes": 911515
    }
   },
   {
