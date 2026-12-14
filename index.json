@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 90,
-  "points": 504281,
+  "points": 507736,
   "corners_labelled": 898,
   "corrected": 9
  },
@@ -2146,17 +2146,17 @@
    "bundle": {
     "file": "tracks/michelin-raceway-road-atlanta.json",
     "track": "Michelin Raceway Road Atlanta",
-    "points": 4218,
-    "manual_points": 3687,
+    "points": 7673,
+    "manual_points": 7125,
     "elevation_pct": 100.0,
-    "runs": 2,
-    "sources": 1,
-    "finish_crossings": 2,
+    "runs": 4,
+    "sources": 2,
+    "finish_crossings": 3,
     "corners": 13,
     "sections": 1,
     "sectors": 0,
-    "updated_at": "2026-11-13T19:00:54.279346+00:00",
-    "bytes": 649107
+    "updated_at": "2026-11-28T00:41:02.845765+00:00",
+    "bytes": 1190768
    }
   },
   {

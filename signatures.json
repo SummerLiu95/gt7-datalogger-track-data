@@ -12879,10 +12879,10 @@
    "official_id": "da093f",
    "official_name": "Michelin Raceway Road Atlanta",
    "length_m": 4049.0,
-   "min_x": -399.1,
+   "min_x": -399.5,
    "max_x": 399.2,
-   "min_z": -817.3,
-   "max_z": 817.5,
+   "min_z": -817.9,
+   "max_z": 818.7,
    "provenance": "survey",
    "path": [
     [32, -769],
