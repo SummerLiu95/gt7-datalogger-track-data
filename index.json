@@ -4,8 +4,8 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 89,
-  "points": 483216,
+  "surveyed": 90,
+  "points": 503850,
   "corners_labelled": 891,
   "corrected": 9
  },
@@ -2284,7 +2284,21 @@
    "type": "real",
    "reverse": false,
    "slug": "n-rburgring-nordschleife-tourist",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/n-rburgring-nordschleife-tourist.json",
+    "track": "Nürburgring Nordschleife Tourist",
+    "points": 20634,
+    "manual_points": 20190,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 1,
+    "corners": 0,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-10T22:59:42.344956+00:00",
+    "bytes": 3174487
+   }
   },
   {
    "official_id": "2066d9",

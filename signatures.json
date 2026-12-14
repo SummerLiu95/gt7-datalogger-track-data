@@ -3,14 +3,14 @@
  "version": 1,
  "counts": {
   "configurations": 132,
-  "with_signature": 87,
-  "from_survey": 64,
+  "with_signature": 88,
+  "from_survey": 65,
   "from_capture": 23,
   "with_path": 83,
   "with_reverse_twin": 41,
   "path_step_m": 20,
-  "ambiguous": 15,
-  "flagged": 10,
+  "ambiguous": 17,
+  "flagged": 11,
   "reverse_layouts": 41
  },
  "dropped_captures": [
@@ -17170,8 +17170,27 @@
     [-957, 1535]
    ],
    "reverse": null,
-   "ambiguous_with": [],
+   "ambiguous_with": [
+    "8dd16b"
+   ],
    "flags": []
+  },
+  {
+   "official_id": "8dd16b",
+   "official_name": "Nürburgring Nordschleife Tourist",
+   "length_m": 20832.0,
+   "min_x": -3048.0,
+   "max_x": 3046.7,
+   "min_z": -3172.0,
+   "max_z": 1684.3,
+   "provenance": "survey",
+   "reverse": null,
+   "ambiguous_with": [
+    "12ceac"
+   ],
+   "flags": [
+    "length_from_catalog"
+   ]
   },
   {
    "official_id": "f3f7f9",
