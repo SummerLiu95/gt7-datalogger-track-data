@@ -5,8 +5,8 @@
  "counts": {
   "configurations": 132,
   "surveyed": 90,
-  "points": 513754,
-  "corners_labelled": 949,
+  "points": 515075,
+  "corners_labelled": 965,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -1024,17 +1024,17 @@
     "file": "tracks/circuit-de-barcelona-catalunya-gp-layout.json",
     "corrections": "corrections/circuit-de-barcelona-catalunya-gp-layout.json",
     "track": "Circuit de Barcelona-Catalunya GP Layout",
-    "points": 5324,
-    "manual_points": 4514,
+    "points": 6645,
+    "manual_points": 5855,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
-    "finish_crossings": 3,
-    "corners": 0,
+    "runs": 5,
+    "sources": 2,
+    "finish_crossings": 4,
+    "corners": 16,
     "sections": 0,
-    "sectors": 0,
-    "updated_at": "2026-09-20T17:34:54.730533+00:00",
-    "bytes": 823567
+    "sectors": 2,
+    "updated_at": "2026-11-21T23:55:34.905460+00:00",
+    "bytes": 1098222
    }
   },
   {
