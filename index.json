@@ -5,8 +5,8 @@
  "counts": {
   "configurations": 132,
   "surveyed": 90,
-  "points": 509488,
-  "corners_labelled": 936,
+  "points": 513754,
+  "corners_labelled": 949,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2749,17 +2749,17 @@
    "bundle": {
     "file": "tracks/tokyo-expressway-central-clockwise.json",
     "track": "Tokyo Expressway - Central Clockwise",
-    "points": 4238,
-    "manual_points": 4238,
+    "points": 8504,
+    "manual_points": 8504,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
-    "finish_crossings": 4,
-    "corners": 0,
+    "runs": 5,
+    "sources": 3,
+    "finish_crossings": 7,
+    "corners": 13,
     "sections": 0,
-    "sectors": 0,
-    "updated_at": "2026-11-07T16:40:01.859362+00:00",
-    "bytes": 636763
+    "sectors": 2,
+    "updated_at": "2026-12-13T21:13:44.419785+00:00",
+    "bytes": 1280734
    }
   },
   {
