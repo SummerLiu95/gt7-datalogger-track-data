@@ -6,7 +6,7 @@
   "configurations": 132,
   "surveyed": 90,
   "points": 509488,
-  "corners_labelled": 898,
+  "corners_labelled": 936,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -32,11 +32,11 @@
     "runs": 7,
     "sources": 1,
     "finish_crossings": 4,
-    "corners": 0,
+    "corners": 38,
     "sections": 0,
     "sectors": 2,
-    "updated_at": "2026-11-22T20:37:02.267873+00:00",
-    "bytes": 4065556
+    "updated_at": "2026-11-24T12:45:48.996961+00:00",
+    "bytes": 4069582
    }
   },
   {
