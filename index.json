@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 90,
-  "points": 515075,
+  "points": 516504,
   "corners_labelled": 965,
   "corrected": 9
  },
@@ -1586,17 +1586,17 @@
    "bundle": {
     "file": "tracks/eiger-nordwand-reverse.json",
     "track": "Eiger Nordwand (Reverse)",
-    "points": 2416,
-    "manual_points": 2326,
+    "points": 3845,
+    "manual_points": 3751,
     "elevation_pct": 100.0,
-    "runs": 2,
-    "sources": 1,
+    "runs": 5,
+    "sources": 2,
     "finish_crossings": 1,
     "corners": 15,
     "sections": 0,
     "sectors": 2,
-    "updated_at": "2026-11-29T22:25:21.515039+00:00",
-    "bytes": 368609
+    "updated_at": "2026-12-08T22:39:33.795474+00:00",
+    "bytes": 608899
    }
   },
   {
