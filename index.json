@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 91,
-  "points": 519699,
-  "corners_labelled": 1028,
+  "surveyed": 92,
+  "points": 524685,
+  "corners_labelled": 1045,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -613,7 +613,21 @@
    "type": "original",
    "reverse": false,
    "slug": "autumn-ring",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring.json",
+    "track": "Autumn Ring",
+    "points": 4986,
+    "manual_points": 4120,
+    "elevation_pct": 100.0,
+    "runs": 17,
+    "sources": 1,
+    "finish_crossings": 3,
+    "corners": 17,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-17T01:50:47.917805+00:00",
+    "bytes": 772710
+   }
   },
   {
    "official_id": "9702ab",
