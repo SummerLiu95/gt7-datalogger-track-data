@@ -5,8 +5,8 @@
  "counts": {
   "configurations": 132,
   "surveyed": 92,
-  "points": 524685,
-  "corners_labelled": 1045,
+  "points": 525811,
+  "corners_labelled": 1052,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -1992,17 +1992,17 @@
    "bundle": {
     "file": "tracks/kyoto-driving-park-miyabi.json",
     "track": "Kyoto Driving Park - Miyabi",
-    "points": 3153,
-    "manual_points": 1397,
+    "points": 4279,
+    "manual_points": 2812,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
-    "finish_crossings": 5,
-    "corners": 0,
+    "runs": 3,
+    "sources": 2,
+    "finish_crossings": 6,
+    "corners": 7,
     "sections": 0,
-    "sectors": 0,
-    "updated_at": "2026-09-23T11:31:48.835337+00:00",
-    "bytes": 502958
+    "sectors": 2,
+    "updated_at": "2026-11-21T22:02:58.410632+00:00",
+    "bytes": 694535
    }
   },
   {
