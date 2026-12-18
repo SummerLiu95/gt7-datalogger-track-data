@@ -5,8 +5,8 @@
  "counts": {
   "configurations": 132,
   "surveyed": 92,
-  "points": 525811,
-  "corners_labelled": 1052,
+  "points": 526249,
+  "corners_labelled": 1063,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -1094,17 +1094,17 @@
    "bundle": {
     "file": "tracks/circuit-de-barcelona-catalunya-rallycross-layout.json",
     "track": "Circuit de Barcelona-Catalunya Rallycross Layout",
-    "points": 1287,
-    "manual_points": 1138,
+    "points": 1725,
+    "manual_points": 1554,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
+    "runs": 5,
+    "sources": 2,
     "finish_crossings": 2,
-    "corners": 0,
+    "corners": 11,
     "sections": 0,
-    "sectors": 0,
-    "updated_at": "2026-09-23T08:52:59.670659+00:00",
-    "bytes": 195760
+    "sectors": 2,
+    "updated_at": "2026-11-26T13:52:26.344903+00:00",
+    "bytes": 278820
    }
   },
   {
