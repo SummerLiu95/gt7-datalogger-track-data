@@ -4,8 +4,8 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 92,
-  "points": 533631,
+  "surveyed": 93,
+  "points": 540154,
   "corners_labelled": 1172,
   "corrected": 9
  },
@@ -1499,7 +1499,21 @@
    "type": "original",
    "reverse": false,
    "slug": "dragon-trail-seaside",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/dragon-trail-seaside.json",
+    "track": "Dragon Trail - Seaside",
+    "points": 6523,
+    "manual_points": 6359,
+    "elevation_pct": 100.0,
+    "runs": 3,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 0,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-18T17:31:07.362150+00:00",
+    "bytes": 990126
+   }
   },
   {
    "official_id": "1095b7",
