@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 93,
-  "points": 540154,
+  "points": 540292,
   "corners_labelled": 1172,
   "corrected": 9
  },
@@ -82,17 +82,17 @@
    "bundle": {
     "file": "tracks/alsace-village.json",
     "track": "Alsace - Village",
-    "points": 5369,
+    "points": 5507,
     "manual_points": 5230,
     "elevation_pct": 100.0,
-    "runs": 2,
-    "sources": 1,
-    "finish_crossings": 2,
+    "runs": 5,
+    "sources": 2,
+    "finish_crossings": 4,
     "corners": 17,
     "sections": 0,
     "sectors": 2,
-    "updated_at": "2026-11-30T15:46:43.899548+00:00",
-    "bytes": 815978
+    "updated_at": "2026-12-20T05:49:02.511310+00:00",
+    "bytes": 840263
    }
   },
   {
