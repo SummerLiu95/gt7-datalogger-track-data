@@ -4,8 +4,8 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 97,
-  "points": 575780,
+  "surveyed": 98,
+  "points": 577249,
   "corners_labelled": 1259,
   "corrected": 9
  },
@@ -683,7 +683,21 @@
    "type": "original",
    "reverse": false,
    "slug": "autumn-ring-mini",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring-mini.json",
+    "track": "Autumn Ring - Mini",
+    "points": 1469,
+    "manual_points": 1435,
+    "elevation_pct": 100.0,
+    "runs": 6,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 0,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-20T22:58:24.890361+00:00",
+    "bytes": 220264
+   }
   },
   {
    "official_id": "d6558e",
