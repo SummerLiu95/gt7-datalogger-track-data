@@ -5,8 +5,8 @@
  "counts": {
   "configurations": 132,
   "surveyed": 98,
-  "points": 577835,
-  "corners_labelled": 1259,
+  "points": 586945,
+  "corners_labelled": 1276,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -1600,17 +1600,17 @@
    "bundle": {
     "file": "tracks/dragon-trail-gardens-reverse.json",
     "track": "Dragon Trail - Gardens (Reverse)",
-    "points": 134,
-    "manual_points": 0,
+    "points": 9244,
+    "manual_points": 8119,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
-    "finish_crossings": 2,
-    "corners": 0,
+    "runs": 20,
+    "sources": 5,
+    "finish_crossings": 8,
+    "corners": 17,
     "sections": 0,
-    "sectors": 0,
-    "updated_at": "2026-10-29T01:41:22.560692+00:00",
-    "bytes": 21676
+    "sectors": 2,
+    "updated_at": "2026-12-21T00:13:12.469622+00:00",
+    "bytes": 1593988
    }
   },
   {
