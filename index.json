@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 96,
-  "points": 571575,
-  "corners_labelled": 1248,
+  "surveyed": 97,
+  "points": 575780,
+  "corners_labelled": 1259,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2564,7 +2564,21 @@
    "type": "original",
    "reverse": false,
    "slug": "sardegna-road-track-c",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/sardegna-road-track-c.json",
+    "track": "Sardegna - Road Track - C",
+    "points": 4205,
+    "manual_points": 3806,
+    "elevation_pct": 100.0,
+    "runs": 14,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 11,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-20T21:06:02.485032+00:00",
+    "bytes": 646847
+   }
   },
   {
    "official_id": "c4a6df",
