@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 94,
-  "points": 546105,
+  "points": 546181,
   "corners_labelled": 1186,
   "corrected": 9
  },
@@ -3087,17 +3087,17 @@
    "bundle": {
     "file": "tracks/willow-springs-international-raceway-streets-of-willow-springs-reverse.json",
     "track": "Willow Springs International Raceway: Streets of Willow Springs (Reverse)",
-    "points": 2496,
-    "manual_points": 2468,
+    "points": 2572,
+    "manual_points": 2543,
     "elevation_pct": 100.0,
-    "runs": 2,
-    "sources": 1,
+    "runs": 3,
+    "sources": 2,
     "finish_crossings": 2,
     "corners": 14,
     "sections": 0,
     "sectors": 2,
-    "updated_at": "2026-11-26T11:39:48.979892+00:00",
-    "bytes": 381924
+    "updated_at": "2026-12-18T22:20:01.914949+00:00",
+    "bytes": 394655
    }
   },
   {
