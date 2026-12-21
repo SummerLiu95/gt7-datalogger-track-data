@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 94,
-  "points": 546840,
-  "corners_labelled": 1192,
+  "surveyed": 95,
+  "points": 560864,
+  "corners_labelled": 1234,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -529,7 +529,21 @@
    "type": "original",
    "reverse": false,
    "slug": "autumn-ring-gp",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring-gp.json",
+    "track": "Autumn Ring - GP",
+    "points": 14024,
+    "manual_points": 13659,
+    "elevation_pct": 100.0,
+    "runs": 11,
+    "sources": 1,
+    "finish_crossings": 1,
+    "corners": 42,
+    "sections": 0,
+    "sectors": 4,
+    "updated_at": "2026-12-17T23:16:05.194629+00:00",
+    "bytes": 2147260
+   }
   },
   {
    "official_id": "3923cd",
