@@ -5,8 +5,8 @@
  "counts": {
   "configurations": 132,
   "surveyed": 94,
-  "points": 546181,
-  "corners_labelled": 1186,
+  "points": 546840,
+  "corners_labelled": 1192,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2413,17 +2413,17 @@
    "bundle": {
     "file": "tracks/red-bull-ring-short-track.json",
     "track": "Red Bull Ring Short Track",
-    "points": 3431,
-    "manual_points": 823,
+    "points": 4090,
+    "manual_points": 1955,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
-    "finish_crossings": 9,
-    "corners": 0,
+    "runs": 8,
+    "sources": 3,
+    "finish_crossings": 10,
+    "corners": 6,
     "sections": 0,
-    "sectors": 0,
-    "updated_at": "2026-09-15T22:22:02.973468+00:00",
-    "bytes": 544055
+    "sectors": 2,
+    "updated_at": "2026-12-09T23:52:05.955052+00:00",
+    "bytes": 662560
    }
   },
   {
