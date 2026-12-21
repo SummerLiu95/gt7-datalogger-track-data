@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 98,
-  "points": 577249,
+  "points": 577835,
   "corners_labelled": 1259,
   "corrected": 9
  },
@@ -138,17 +138,17 @@
    "bundle": {
     "file": "tracks/alsace-test-course.json",
     "track": "Alsace - Test Course",
-    "points": 2570,
-    "manual_points": 736,
+    "points": 3156,
+    "manual_points": 1493,
     "elevation_pct": 100.0,
-    "runs": 12,
-    "sources": 2,
+    "runs": 13,
+    "sources": 3,
     "finish_crossings": 6,
     "corners": 7,
     "sections": 0,
     "sectors": 2,
-    "updated_at": "2026-12-09T15:07:32.961535+00:00",
-    "bytes": 402891
+    "updated_at": "2026-12-19T14:06:09.562582+00:00",
+    "bytes": 496881
    }
   },
   {
