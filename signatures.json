@@ -17196,9 +17196,9 @@
    "official_id": "f3f7f9",
    "official_name": "Red Bull Ring",
    "length_m": 4286.0,
-   "min_x": -401.6,
+   "min_x": -405.2,
    "max_x": 864.2,
-   "min_z": -409.2,
+   "min_z": -429.3,
    "max_z": 393.3,
    "provenance": "survey",
    "path": [
