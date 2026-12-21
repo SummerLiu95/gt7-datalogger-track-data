@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 98,
-  "points": 592978,
+  "points": 593475,
   "corners_labelled": 1276,
   "corrected": 9
  },
@@ -2918,17 +2918,17 @@
     "file": "tracks/trial-mountain-circuit.json",
     "corrections": "corrections/trial-mountain-circuit.json",
     "track": "Trial Mountain Circuit",
-    "points": 5311,
+    "points": 5808,
     "manual_points": 5136,
     "elevation_pct": 100.0,
-    "runs": 1,
-    "sources": 1,
-    "finish_crossings": 3,
+    "runs": 10,
+    "sources": 2,
+    "finish_crossings": 8,
     "corners": 0,
     "sections": 0,
     "sectors": 0,
-    "updated_at": "2026-09-15T22:22:03.551860+00:00",
-    "bytes": 807256
+    "updated_at": "2026-12-20T04:15:28.066743+00:00",
+    "bytes": 893316
    }
   },
   {
