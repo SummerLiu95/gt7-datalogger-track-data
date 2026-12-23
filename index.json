@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 98,
-  "points": 595028,
+  "points": 595113,
   "corners_labelled": 1307,
   "corrected": 9
  },
@@ -630,17 +630,17 @@
    "bundle": {
     "file": "tracks/autumn-ring.json",
     "track": "Autumn Ring",
-    "points": 4986,
-    "manual_points": 4120,
+    "points": 5071,
+    "manual_points": 4198,
     "elevation_pct": 100.0,
-    "runs": 17,
+    "runs": 22,
     "sources": 1,
-    "finish_crossings": 3,
+    "finish_crossings": 4,
     "corners": 17,
     "sections": 0,
     "sectors": 2,
-    "updated_at": "2026-12-17T01:50:47.917805+00:00",
-    "bytes": 772710
+    "updated_at": "2026-12-22T11:13:19.240378+00:00",
+    "bytes": 786144
    }
   },
   {
