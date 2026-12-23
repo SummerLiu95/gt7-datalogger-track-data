@@ -5,7 +5,7 @@
  "counts": {
   "configurations": 132,
   "surveyed": 98,
-  "points": 595018,
+  "points": 595028,
   "corners_labelled": 1307,
   "corrected": 9
  },
@@ -194,17 +194,17 @@
    "bundle": {
     "file": "tracks/autodrome-lago-maggiore-full-course.json",
     "track": "Autodrome Lago Maggiore (Full Course)",
-    "points": 18838,
-    "manual_points": 11808,
+    "points": 18848,
+    "manual_points": 11818,
     "elevation_pct": 100.0,
-    "runs": 15,
+    "runs": 17,
     "sources": 3,
-    "finish_crossings": 9,
+    "finish_crossings": 10,
     "corners": 17,
     "sections": 0,
     "sectors": 3,
-    "updated_at": "2026-12-21T22:24:25.290540+00:00",
-    "bytes": 2970154
+    "updated_at": "2026-12-22T10:53:05.396171+00:00",
+    "bytes": 2972082
    }
   },
   {
