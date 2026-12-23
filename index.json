@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 98,
-  "points": 595113,
-  "corners_labelled": 1307,
+  "surveyed": 99,
+  "points": 598114,
+  "corners_labelled": 1318,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -711,7 +711,21 @@
    "type": "original",
    "reverse": true,
    "slug": "autumn-ring-mini-reverse",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring-mini-reverse.json",
+    "track": "Autumn Ring - Mini (Reverse)",
+    "points": 3001,
+    "manual_points": 2931,
+    "elevation_pct": 100.0,
+    "runs": 4,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 11,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-22T15:59:05.644255+00:00",
+    "bytes": 451425
+   }
   },
   {
    "official_id": "101516",
