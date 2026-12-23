@@ -1251,13 +1251,13 @@
     "points": 17805,
     "manual_points": 14944,
     "elevation_pct": 100.0,
-    "runs": 25,
+    "runs": 26,
     "sources": 2,
     "finish_crossings": 4,
     "corners": 20,
     "sections": 0,
     "sectors": 2,
-    "updated_at": "2026-12-19T15:36:59.341247+00:00",
+    "updated_at": "2026-12-22T16:02:02.652350+00:00",
     "bytes": 2805587
    }
   },
