@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 99,
-  "points": 598114,
-  "corners_labelled": 1318,
+  "surveyed": 100,
+  "points": 613474,
+  "corners_labelled": 1360,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -557,7 +557,21 @@
    "type": "original",
    "reverse": true,
    "slug": "autumn-ring-gp-reverse",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring-gp-reverse.json",
+    "track": "Autumn Ring - GP (Reverse)",
+    "points": 15360,
+    "manual_points": 15343,
+    "elevation_pct": 100.0,
+    "runs": 4,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 42,
+    "sections": 0,
+    "sectors": 4,
+    "updated_at": "2026-12-22T23:20:06.118607+00:00",
+    "bytes": 2288392
+   }
   },
   {
    "official_id": "a0b68f",
