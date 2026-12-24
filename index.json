@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 101,
-  "points": 617053,
-  "corners_labelled": 1370,
+  "surveyed": 102,
+  "points": 620102,
+  "corners_labelled": 1381,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2648,7 +2648,21 @@
    "type": "original",
    "reverse": true,
    "slug": "sardegna-road-track-c-reverse",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/sardegna-road-track-c-reverse.json",
+    "track": "Sardegna - Road Track - C (Reverse)",
+    "points": 3049,
+    "manual_points": 3049,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 11,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-23T23:26:13.935717+00:00",
+    "bytes": 455091
+   }
   },
   {
    "official_id": "89bb71",
