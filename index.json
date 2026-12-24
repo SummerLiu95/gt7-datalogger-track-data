@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 100,
-  "points": 613474,
-  "corners_labelled": 1360,
+  "surveyed": 101,
+  "points": 617053,
+  "corners_labelled": 1370,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -289,7 +289,21 @@
    "type": "original",
    "reverse": false,
    "slug": "autodrome-lago-maggiore-west-end",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autodrome-lago-maggiore-west-end.json",
+    "track": "Autodrome Lago Maggiore - West End",
+    "points": 3579,
+    "manual_points": 3578,
+    "elevation_pct": 100.0,
+    "runs": 13,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 10,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-23T22:36:32.140246+00:00",
+    "bytes": 536485
+   }
   },
   {
    "official_id": "5f2207",
