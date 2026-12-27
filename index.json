@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 110,
-  "points": 650925,
-  "corners_labelled": 1471,
+  "surveyed": 111,
+  "points": 656656,
+  "corners_labelled": 1491,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -1667,7 +1667,21 @@
    "type": "original",
    "reverse": true,
    "slug": "dragon-trail-seaside-reverse",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/dragon-trail-seaside-reverse.json",
+    "track": "Dragon Trail - Seaside (Reverse)",
+    "points": 5731,
+    "manual_points": 5727,
+    "elevation_pct": 100.0,
+    "runs": 4,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 20,
+    "sections": 0,
+    "sectors": 0,
+    "updated_at": "2026-12-26T21:24:38.003073+00:00",
+    "bytes": 864459
+   }
   },
   {
    "official_id": "1a1157",
