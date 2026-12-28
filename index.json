@@ -4,8 +4,8 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 113,
-  "points": 683504,
+  "surveyed": 114,
+  "points": 690239,
   "corners_labelled": 1501,
   "corrected": 9
  },
@@ -3026,7 +3026,21 @@
    "type": "original",
    "reverse": false,
    "slug": "tokyo-expressway-south-counterclockwise",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/tokyo-expressway-south-counterclockwise.json",
+    "track": "Tokyo Expressway - South Counterclockwise",
+    "points": 6735,
+    "manual_points": 6735,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 0,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-28T00:24:50.804004+00:00",
+    "bytes": 1016087
+   }
   },
   {
    "official_id": "afcb24",
