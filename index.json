@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 116,
-  "points": 720553,
-  "corners_labelled": 1635,
+  "surveyed": 117,
+  "points": 725825,
+  "corners_labelled": 1650,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2171,7 +2171,21 @@
    "type": "original",
    "reverse": true,
    "slug": "kyoto-driving-park-yamagiwa-reverse",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/kyoto-driving-park-yamagiwa-reverse.json",
+    "track": "Kyoto Driving Park - Yamagiwa (Reverse)",
+    "points": 5272,
+    "manual_points": 5267,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 15,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-28T23:04:35.535714+00:00",
+    "bytes": 800818
+   }
   },
   {
    "official_id": "53f1ef",
