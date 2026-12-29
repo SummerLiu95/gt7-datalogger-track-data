@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 114,
-  "points": 690239,
-  "corners_labelled": 1613,
+  "surveyed": 115,
+  "points": 715376,
+  "corners_labelled": 1620,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2452,7 +2452,21 @@
    "type": "real",
    "reverse": false,
    "slug": "n-rburgring-24h",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/n-rburgring-24h.json",
+    "track": "Nürburgring 24h",
+    "points": 25137,
+    "manual_points": 25130,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 7,
+    "sections": 0,
+    "sectors": 0,
+    "updated_at": "2026-12-28T15:15:41.961887+00:00",
+    "bytes": 3864484
+   }
   },
   {
    "official_id": "31acde",
