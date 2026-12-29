@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 115,
-  "points": 715376,
-  "corners_labelled": 1620,
+  "surveyed": 116,
+  "points": 720553,
+  "corners_labelled": 1635,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2143,7 +2143,21 @@
    "type": "original",
    "reverse": false,
    "slug": "kyoto-driving-park-yamagiwa",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/kyoto-driving-park-yamagiwa.json",
+    "track": "Kyoto Driving Park - Yamagiwa",
+    "points": 5177,
+    "manual_points": 5177,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 15,
+    "sections": 0,
+    "sectors": 3,
+    "updated_at": "2026-12-28T22:22:35.481310+00:00",
+    "bytes": 786135
+   }
   },
   {
    "official_id": "d83aeb",
