@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 117,
-  "points": 725825,
-  "corners_labelled": 1650,
+  "surveyed": 118,
+  "points": 732957,
+  "corners_labelled": 1669,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2115,7 +2115,21 @@
    "type": "original",
    "reverse": false,
    "slug": "kyoto-driving-park-yamagiwa-miyabi",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/kyoto-driving-park-yamagiwa-miyabi.json",
+    "track": "Kyoto Driving Park - Yamagiwa+Miyabi",
+    "points": 7132,
+    "manual_points": 7132,
+    "elevation_pct": 100.0,
+    "runs": 5,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 19,
+    "sections": 0,
+    "sectors": 6,
+    "updated_at": "2026-12-29T10:54:42.942874+00:00",
+    "bytes": 1082070
+   }
   },
   {
    "official_id": "341218",
