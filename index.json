@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 120,
-  "points": 745593,
-  "corners_labelled": 1705,
+  "surveyed": 121,
+  "points": 751330,
+  "corners_labelled": 1732,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -711,7 +711,21 @@
    "type": "original",
    "reverse": false,
    "slug": "autumn-ring-east",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring-east.json",
+    "track": "Autumn Ring - East",
+    "points": 5737,
+    "manual_points": 5737,
+    "elevation_pct": 100.0,
+    "runs": 5,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 27,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-29T23:00:29.066217+00:00",
+    "bytes": 863925
+   }
   },
   {
    "official_id": "d3d9aa",
