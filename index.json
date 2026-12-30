@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 119,
-  "points": 740201,
-  "corners_labelled": 1688,
+  "surveyed": 120,
+  "points": 745593,
+  "corners_labelled": 1705,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -2620,7 +2620,21 @@
    "type": "real",
    "reverse": false,
    "slug": "n-rburgring-gp",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/n-rburgring-gp.json",
+    "track": "Nürburgring GP",
+    "points": 5392,
+    "manual_points": 5392,
+    "elevation_pct": 100.0,
+    "runs": 7,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 17,
+    "sections": 0,
+    "sectors": 3,
+    "updated_at": "2026-12-29T15:34:51.771711+00:00",
+    "bytes": 834366
+   }
   },
   {
    "official_id": "9ec2c6",
