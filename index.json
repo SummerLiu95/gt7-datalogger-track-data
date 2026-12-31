@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 121,
-  "points": 751330,
-  "corners_labelled": 1732,
+  "surveyed": 122,
+  "points": 757454,
+  "corners_labelled": 1759,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -739,7 +739,21 @@
    "type": "original",
    "reverse": true,
    "slug": "autumn-ring-east-reverse",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring-east-reverse.json",
+    "track": "Autumn Ring - East (Reverse)",
+    "points": 6124,
+    "manual_points": 6122,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 27,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-30T10:29:36.885025+00:00",
+    "bytes": 923654
+   }
   },
   {
    "official_id": "6f7618",
