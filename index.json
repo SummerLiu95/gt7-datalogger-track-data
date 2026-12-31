@@ -4,9 +4,9 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 122,
-  "points": 757454,
-  "corners_labelled": 1759,
+  "surveyed": 123,
+  "points": 763938,
+  "corners_labelled": 1791,
   "corrected": 9
  },
  "unmatched_bundles": [],
@@ -683,7 +683,21 @@
    "type": "original",
    "reverse": false,
    "slug": "autumn-ring-west",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/autumn-ring-west.json",
+    "track": "Autumn Ring - West",
+    "points": 6484,
+    "manual_points": 6484,
+    "elevation_pct": 100.0,
+    "runs": 3,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 32,
+    "sections": 0,
+    "sectors": 2,
+    "updated_at": "2026-12-30T13:48:20.832453+00:00",
+    "bytes": 978374
+   }
   },
   {
    "official_id": "e6b22a",
