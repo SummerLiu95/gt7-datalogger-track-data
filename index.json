@@ -4,8 +4,8 @@
  "bundle_format_version": 5,
  "counts": {
   "configurations": 132,
-  "surveyed": 124,
-  "points": 770473,
+  "surveyed": 125,
+  "points": 794383,
   "corners_labelled": 1823,
   "corrected": 9
  },
@@ -2592,7 +2592,21 @@
    "type": "real",
    "reverse": false,
    "slug": "n-rburgring-endurance",
-   "bundle": null
+   "bundle": {
+    "file": "tracks/n-rburgring-endurance.json",
+    "track": "Nürburgring Endurance",
+    "points": 23910,
+    "manual_points": 23910,
+    "elevation_pct": 100.0,
+    "runs": 2,
+    "sources": 1,
+    "finish_crossings": 2,
+    "corners": 0,
+    "sections": 0,
+    "sectors": 14,
+    "updated_at": "2026-12-30T22:45:31.980310+00:00",
+    "bytes": 3668978
+   }
   },
   {
    "official_id": "592211",
